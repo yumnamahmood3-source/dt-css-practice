@@ -1,0 +1,32 @@
+#special { 
+    color: green; 
+}
+
+p { 
+    color: black; 
+}
+
+.note { 
+    color: blue; 
+}
+
+p { 
+    color: gray; 
+}
+
+.box { 
+    color: orange; 
+}
+
+.note { 
+    color: purple; 
+}
+
+
+/* One = both rules are p so gray wins over black because of order
+
+Two = .note (purple) wins over .note(blue) due to order and wins over p element bcz of specificity 
+
+Three = #special - green wins over .note and p rules as ID over class or element.
+
+Four = p (gray) wins over other p (black) bcz of order and wins over .box (orange) since it comes under inherited styles from .box.*/
