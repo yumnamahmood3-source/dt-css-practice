@@ -1,0 +1,25 @@
+body {
+    font-family: 'Poppins';
+    color: #333333;
+    padding: 2rem;
+}
+
+h1 {
+    font-size: 2rem;
+    color: indigo;
+}
+
+h2{
+    font-size: 1rem;
+    font-weight: 500;
+    color: #6b7090;
+}
+
+p {
+    line-height: 1.6;
+}
+
+a {
+    font-weight: 600;
+    color: indigo;
+}
