@@ -1,0 +1,32 @@
+body {
+    font-family: 'Poppins';
+}
+
+h1 {
+    font-size: 2rem;
+    color: indigo;
+}
+
+.team {
+    list-style: none;
+    padding: 0;
+    border: 1px solid rebeccapurple ;
+    box-shadow: 2px 7px 7px  rgb(229, 207, 247);
+}
+
+.team li {
+    padding: 7px;
+}
+
+.team li:nth-child(odd) {
+    background-color: rgb(218, 215, 215);
+}
+
+a:hover {
+    color: whitesmoke;
+    background-color:darkslateblue;
+}
+
+input:focus {
+    border: 3px solid indigo;
+}
