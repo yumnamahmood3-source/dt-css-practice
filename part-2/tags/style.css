@@ -1,0 +1,26 @@
+body {
+    margin: 2%;
+    font-family: 'Poppins', serif;
+    min-height: 100vh; 
+    background-color: azure;
+}
+
+h2 {
+    color: darkslateblue;
+}
+
+.tags {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+li {
+    background-color: indigo;
+    color: white;
+    font-size: 0.85rem;
+    padding: 5px 14px;
+    border-radius: 20px;
+}
